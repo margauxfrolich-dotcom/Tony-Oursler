@@ -1,0 +1,43 @@
+/*Centering content*/
+body {
+  width: 70%;
+  margin: 0 auto;
+  margin-top: 24px;
+  margin-bottom: 40px;
+}
+
+/*Changing color of main heading*/
+h1 {
+  color: #4d3778;
+}
+
+/*Changing typeface of main heading*/
+h1 {
+  font-family: Georgia, serif;
+}
+
+/*Changing typeface of paras*/
+p {
+  font-family: Georgia, serif;
+}
+
+/*Changing color of para text to purple*/
+.purpText {
+  color: #4d3778;
+}
+
+/*accomplishment Div*/
+#funfacts {
+  background-color: #ab8aeb;
+  padding: 20px;
+  border-radius: 12px;
+}
+/*accomplishment Div Heading to white*/
+#whiteHeading {
+  color: white;
+  font-family: Georgia,serif;
+}
+/*Making header image fit full width*/
+#myHeader {
+  width: 100%;
+}
